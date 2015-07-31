@@ -1,33 +1,48 @@
-# Structure of the Ansible script
+This page describes how to use the Ansible provisioning script.
 
-The Ansible script has the following __entry points__:
- * main.yml. It installs of all the components of _PTAnywhere_. In other words, it includes the following _subentry points_:
-  * webservers.yml. It installs and configures a [Tomcat 7](http://tomcat.apache.org/) server.
-  * schedulers.yml. It installs and configures a [Redis](http://redis.io/) server.
-  * ptinstances.yml. It installs and configures [Docker](https://www.docker.com), the Docker container with _Packet Tracer_ and the [internal HTTP API](https://github.com/PTAnywhere/pt-instances-management) which manages these containers in Docker.
- * pt_only.yml. It installs _Packet Tracer_ and configures a graphic access to it through VNC. For more information please check [the Preparing the PT installation section](Preparing-the-PT-installation).
-  * pt_only_backup.yml. It fetches the configuration files from the previous installation.
+# Configuration
 
-The Ansible script is structured in the following _roles_:
-[Entry points]
-[Roles description]
+Edit the __inventory file__ called _machine_ to specify your machine(s) details.
+The machines can belong to three different groups:
+ * _web_ is the group which contains the machines which will serve the _PTAnywhere_ web application.
+ * _scheduling_ is the group which contains the machines where the session information will be stored.
+ * _pt\_backend_ groups the machines which provide PT instances through their internal [HTTP API](https://github.com/PTAnywhere/pt-instances-management).
 
+You might also want to customize the values of the following __variables__:
+ * _remote\_user_ in _group\_vars/local_. It should be the same as the one specified through Ansible's _-u_ parameter.
+ * _installation\_file_ in _group\_vars/pt_backend_. This is the compressed folder of the base Packet Tracer installation. For more information, check [this page](https://github.com/PTAnywhere/ptAnywhere-installation/wiki/Preparing-the-PT-installation).
+ * _pt\_configuration\_file_ in _group\_vars/pt_backend_. You can set to "false" if you do not want to copy it.  For more information, check [this page](https://github.com/PTAnywhere/ptAnywhere-installation/wiki/Preparing-the-PT-installation).
 
 # Typical usage
 
-Edit the inventory file called __machine__ to specify your machine(s) details.
-
 Go to this project's root directory and simply type:
-
-    ansible-playbook -vvvv -u [remote-user] -l 'local' -i machine --private-key [private-key-location] ptinstances.yml
-
-If everything goes smoothly, you will be able to connect to the port 5901 with a VNC client and see the PacketTracer instance running.
-
-If you also want to install the web application server and its dependencies try:
 
     ansible-playbook -vvvv -u [remote-user] -l 'local' -i machine --private-key [private-key-location] main.yml
 
+You can also use any of the other _entry points_ described in the next section.
+For example, to install only the web server run:
 
-# Important installation variables
+    ansible-playbook -vvvv -u [remote-user] -l 'local' -i machine --private-key [private-key-location] webservers.yml
 
-Describe how to pass different elements.
+
+# Other entry points
+
+The Ansible script has the following __entry points__:
+ * _main.yml_ installs of all the components of _PTAnywhere_. In other words, it includes the following _subentry points_:
+  * _webservers.yml_ installs and configures a [Tomcat 7](http://tomcat.apache.org/) server.
+  * _schedulers.yml_ installs and configures a [Redis](http://redis.io/) server.
+  * _ptinstances.yml_ installs and configures [Docker](https://www.docker.com), the Docker container with _Packet Tracer_ and the [internal HTTP API](https://github.com/PTAnywhere/pt-instances-management) which manages these containers in Docker.
+ * _pt\_only.yml_ installs _Packet Tracer_ and configures a graphic access to it through VNC. For more information please check [the Preparing the PT installation section](Preparing-the-PT-installation).
+  * _pt\_only\_backup.yml_ fetches the configuration files from the previous installation.
+
+
+# Structure of the Ansible script
+
+If you are planning to edit the script (or the [inventory file](http://docs.ansible.com/ansible/intro_inventory.html)), you should now that it is divided in the following __roles__:
+ * _tomcat7_ installs and configures [Tomcat 7](https://tomcat.apache.org/index.html).
+ * _redis_ installs and configures [Redis](http://redis.io/).
+ * _docker_ installs and configures [Docker](https://www.docker.com/).
+ * _packetTracer\_multiple_ creates a Docker container with a Packet Tracer installation inside and installs the [HTTP API](https://github.com/PTAnywhere/pt-instances-management) to manage it.
+ * _packetTracer\_unique_ configures a standalone Packet Tracer installation (with VNC access).
+ * _packetTracer\_unique\_backup_ fetches the PT configuration files.
+ * _vnc_ installs and configures [VNC](https://en.wikipedia.org/wiki/Virtual_Network_Computing) to access to the machine through it.
