@@ -1,5 +1,6 @@
 This project contains an [Ansible](http://www.ansible.com) script to provision machines with the different components of _PTAnywhere_.
 
+# Control machine
 You will run this script from the __control machine__, which must to have:
 
  * [Ansible installed](http://www.ansible.com). I have used the version 1.9.0.1.
@@ -8,6 +9,7 @@ You will run this script from the __control machine__, which must to have:
   * Copy the private key(s) in the control machine.
   * Tell Ansible where the private key is located through the _--private-key_ parameter.
 
+# Provisioned machines
 The machines where the different _PTAnywhere_ components will be installed must:
  * Be [RHEL 7](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/7.0_Release_Notes/)  or any compatible Linux distribution (e.g., [CentOS 7](https://www.centos.org/)). PTAnywhere can be easily installed in any Linux distribution. However, our servers run _RHEL 7_ so the Ansible script is prepared and tested for this distribution. Feel free to contribute adapting the script to other distributions.
  * You might want to customize the following parameters:
@@ -15,4 +17,5 @@ The machines where the different _PTAnywhere_ components will be installed must:
   * Specify the remote user through the _-u_ parameter and in the _group\_vars/local_ file (_remote\_user_ variable).
  * [TODO] Minimum requirements.
 
-If you decide to use the [Vagrant script](https://www.vagrantup.com/), I have tested the version 1.7.2.
+# Vagrant
+If you decide to use the [Vagrant script](https://www.vagrantup.com/), you should know that I have used the version 1.7.2.
