@@ -8,7 +8,7 @@ The script uses [VirtualBox](https://www.virtualbox.org/), but you can modify it
 # Structure of the Vagrant script
 
 The base configuration file can be found in _vagrant/two_machines.rb_.
-This file defines a web server called _websvr_ where the [PTAnywhere](https://github.com/gomezgoiri/ptAnywhere) app should be deployed and a support machine called _node1_ which will have an [HTTP API to manage PT instances](https://github.com/gomezgoiri/pt-instances-management) using Docker.
+This file defines a web server called _websvr_ where the [PTAnywhere](https://github.com/PTAnywhere/ptAnywhere) app should be deployed and a support machine called _node1_ which will have an [HTTP API to manage PT instances](https://github.com/gomezgoiri/pt-instances-management) using Docker.
 
 To create more support machines edit the configuration file on _NOTE 1_.
 
