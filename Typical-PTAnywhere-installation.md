@@ -1,0 +1,1 @@
+A PTAnywhere installation looks like the following image shows.
