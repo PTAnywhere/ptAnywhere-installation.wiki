@@ -14,5 +14,10 @@ The machines where the different _PTAnywhere_ components will be installed must:
  * Be [RHEL 7](https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/html/7.0_Release_Notes/)  or any compatible Linux distribution (e.g., [CentOS 7](https://www.centos.org/)). PTAnywhere can be easily installed in any Linux distribution. However, our servers run _RHEL 7_ so the Ansible script is prepared and tested for this distribution. Feel free to contribute adapting the script to other distributions.
  * [TODO] Minimum requirements.
 
+# PT configuration machine
+The machine where the base Packet Tracer installation can be configured ([click here](Preparing-the-PT-installation) for more information) must:
+ * Be an [Ubuntu Trusty](http://releases.ubuntu.com/14.04/) (64 bits).
+ * [TODO] Minimum requirements.
+
 # Vagrant
 If you decide to use the [Vagrant script](https://www.vagrantup.com/), you should know that I have used the version 1.7.2.
