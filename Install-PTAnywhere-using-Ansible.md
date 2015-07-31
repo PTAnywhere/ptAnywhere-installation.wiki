@@ -7,6 +7,10 @@ The machines can belong to three different groups:
  * _web_ is the group which contains the machines which will serve the _PTAnywhere_ web application.
  * _scheduling_ is the group which contains the machines where the session information will be stored.
  * _pt\_backend_ groups the machines which provide PT instances through their internal [HTTP API](https://github.com/PTAnywhere/pt-instances-management).
+ * ([learninglocker-centos7](https://github.com/gomezgoiri/learninglocker-centos7)'s installation script can be found in its own repository)
+
+
+![PTAnywhere installation diagram with Ansible groups](https://raw.githubusercontent.com/wiki/PTAnywhere/ptAnywhere-installation/typical_installation_ansible.png)
 
 You might also want to customize the values of the following __variables__:
  * _remote\_user_ in _group\_vars/local_. It should be the same as the one specified through Ansible's _-u_ parameter.
