@@ -1,5 +1,14 @@
-# Script structure
+# Structure of the Ansible script
 
+The Ansible script has the following __entry points__:
+ * main.yml. It installs of all the components of _PTAnywhere_. In other words, it includes the following _subentry points_:
+  * webservers.yml. It installs and configures a [Tomcat 7](http://tomcat.apache.org/) server.
+  * schedulers.yml. It installs and configures a [Redis](http://redis.io/) server.
+  * ptinstances.yml. It installs and configures [Docker](https://www.docker.com), the Docker container with _Packet Tracer_ and the [internal HTTP API](https://github.com/PTAnywhere/pt-instances-management) which manages these containers in Docker.
+ * pt_only.yml. It installs _Packet Tracer_ and configures a graphic access to it through VNC. For more information please check [the Preparing the PT installation section](Preparing-the-PT-installation).
+  * pt_only_backup.yml. It fetches the configuration files from the previous installation.
+
+The Ansible script is structured in the following _roles_:
 [Entry points]
 [Roles description]
 
