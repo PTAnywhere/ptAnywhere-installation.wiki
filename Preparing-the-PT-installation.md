@@ -13,6 +13,7 @@ However, the easiest procedure is to create a VM which contains a PT installatio
 
 __Before__ executing this command make sure that:
 
+ * _vars.secret.yml_ exists and has a VNC password set by you.
  * _installation\_file_ inside the _group\_vars/pt\_backend_ file points to a _tar.gz_ file with the base PacketTracer installation. For example, the one you have downloaded from the official site.
  * _pt\_configuration\_file_ inside the _group\_vars/pt\_backend_ file is set to _False_. Alternatively you can add the path to a previous PacketTracer configuration file.
  * The folder _/tmp/backup_ exists. You could also change the folder to be synced in _vagrant/only\_packetTracer.rb_.
