@@ -26,7 +26,7 @@ Go to this project's root directory and simply type:
 You can also use any of the other _entry points_ described in the next section.
 For example, to install only the web server run:
 
-    ansible-playbook -vvvv -u [remote-user] -l 'local' -i machine --private-key [private-key-location] webservers.yml
+    ansible-playbook (...) webservers.yml
 
 
 # Other entry points
