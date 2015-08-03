@@ -50,3 +50,4 @@ If you are planning to edit the script (or the [inventory file](http://docs.ansi
  * _packetTracer\_unique_ configures a standalone Packet Tracer installation (with VNC access).
  * _packetTracer\_unique\_backup_ fetches the PT configuration files.
  * _vnc_ installs and configures [VNC](https://en.wikipedia.org/wiki/Virtual_Network_Computing) to access to the machine through it.
+ * _proxy_ configures the HTTP, HTTPS and FTP proxies in the environment and in Git.
