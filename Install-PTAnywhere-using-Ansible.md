@@ -12,6 +12,8 @@ The machines can belong to three different groups:
 
 ![PTAnywhere installation diagram with Ansible groups](https://raw.githubusercontent.com/wiki/PTAnywhere/ptAnywhere-installation/typical_installation_ansible.png)
 
+Copy _vars.secret.yml.edit_ file to  __vars.secret.yml__ and edit it following the instructions detailed in the file.
+
 You might also want to customize the values of the following __variables__:
  * _remote\_user_ in _group\_vars/local_. It should be the same as the one specified through Ansible's _-u_ parameter.
  * _installation\_file_ in _group\_vars/pt_backend_. This is the compressed folder of the base Packet Tracer installation. For more information, check [this page](https://github.com/PTAnywhere/ptAnywhere-installation/wiki/Preparing-the-PT-installation).
