@@ -16,6 +16,7 @@ Copy _vars.secret.yml.edit_ file to  __vars.secret.yml__ and edit it following t
 
 You might also want to customize the values of the following __variables__:
  * _proxy\_env_ in _group\_vars/local_. Empty values will be simply ignored.
+ * _remote\_group_ in _group\_vars/local_. By default, it has the same name as the remote user.
  * _installation\_file_ in _group\_vars/pt_backend_. This is the compressed folder of the base Packet Tracer installation. For more information, check [this page](https://github.com/PTAnywhere/ptAnywhere-installation/wiki/Preparing-the-PT-installation).
  * _pt\_configuration\_file_ in _group\_vars/pt_backend_. You can set to "false" if you do not want to copy it.  For more information, check [this page](https://github.com/PTAnywhere/ptAnywhere-installation/wiki/Preparing-the-PT-installation).
 
