@@ -7,31 +7,37 @@ The script uses [VirtualBox](https://www.virtualbox.org/), but you can modify it
 
 # Structure of the Vagrant script
 
-The base configuration file can be found in _vagrant/two_machines.rb_.
-This file defines a web server called _websvr_ where the [PTAnywhere](https://github.com/PTAnywhere/ptAnywhere) app should be deployed and a support machine called _node1_ which will have an [HTTP API to manage PT instances](https://github.com/gomezgoiri/pt-instances-management) using Docker.
-
-To create more support machines edit the configuration file on _NOTE 1_.
+The base configuration file can be found in _vagrant/one\_machine.rb_.
+This file defines a unique machine called _ptanywhere_.
+This machine is able to:
+<ol type="a">
+  <li>serve the <a href="https://github.com/PTAnywhere/ptAnywhere">PTAnywhere</a> application and</li>
+  <li><a href="https://github.com/gomezgoiri/pt-instances-management">manage PT instances</a> using Docker.</li>
+</ol>
 
 
 # Usage
 
-To create these VMs:
+To create this VM:
  1. Install [Vagrant](https://www.vagrantup.com/) in the host.
  2. Go to this project's root directory and type ```vagrant up```. <br />
-    This command creates the machines defined in the configuration file and an Ansible inventory file for them (see _.vagrant/provisioners/ansible/inventory_).
- 3. Access _node1_ with ```vagrant ssh node1```.
- 4. Create the base container for PacketTracer instances (only needed the first time): ```docker build --rm -t bla ./```
+    This command creates the machines defined in the configuration file and an Ansible inventory file equivalent to the _machine_ file (see _.vagrant/provisioners/ansible/inventory_).
+ 3. The script will fail at the Docker container creation.
+    The easiest way to solve this is by running the provisioning script again using: ```vagrant provision``` 
 
 Once you have completed these steps, you will be able to:
- * Deploy [PTAnywhere](https://github.com/PTAnywhere/ptAnywhere) in _websvr_.
- * Access and create new instances using the web application on _node1_'s port 80.
+ * Deploy [PTAnywhere](https://github.com/PTAnywhere/ptAnywhere) on port 8080.
+ * Access and manage new instances using the web application on port 80.
 
 
 # Other installations
 
 You can find additional configuration files for creating different installations in the _vagrant_ directory:
 
- * _vagrant/only_packetTracer.rb_: this is a special configuration which creates a VM with PacketTracer installed and VNC enabled to graphically access to the machine. For more information please check [the Preparing the PT installation section](Preparing-the-PT-installation).
+ * _vagrant/two\_machines.rb_: this file defines a web server called _websvr_ where the [PTAnywhere](https://github.com/PTAnywhere/ptAnywhere) app should be deployed and a support machine called _node1_ which will have an [HTTP API to manage PT instances](https://github.com/gomezgoiri/pt-instances-management) using Docker.
+   To create more support machines edit the configuration file on _NOTE 1_.
+ * _vagrant/only\_packetTracer.rb_: this is a special configuration which creates a VM with PacketTracer installed and VNC enabled to graphically access to the machine.
+   For more information please check [the Preparing the PT installation section](Preparing-the-PT-installation).
 
 
 To create any of these installations run:
