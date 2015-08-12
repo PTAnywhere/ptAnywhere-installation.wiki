@@ -16,8 +16,7 @@ The machines where the different _PTAnywhere_ components will be installed must:
 
 # PT configuration machine
 The machine where the base Packet Tracer installation can be configured ([click here](Preparing-the-PT-installation) for more information) must:
- * Be an [Ubuntu Trusty](http://releases.ubuntu.com/14.04/) (64 bits).
- * [TODO] Minimum requirements.
+ * Be _RHEL 7_ or any compatible Linux distribution (e.g., _CentOS 7_).
 
 # Vagrant
 If you decide to use the [Vagrant script](https://www.vagrantup.com/), you should know that I have used the version 1.7.2.
