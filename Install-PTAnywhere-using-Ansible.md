@@ -54,4 +54,4 @@ If you are planning to edit the script (or the [inventory file](http://docs.ansi
  * _pt\_instance\_manager_ creates a Docker container with a _Packet Tracer_ installation inside and installs the [HTTP API](https://github.com/PTAnywhere/pt-instances-management) to manage it.
  * _pt\_configurator_ configures a standalone _Packet Tracer_ installation (with VNC access).
  * _pt\_configurator\_backup_ fetches the PT configuration files.
- * _proxy_ configures the HTTP, HTTPS and FTP proxies in the environment and in Git.
+ * _proxy_ configures the HTTP, HTTPS and FTP proxies in the environment.
