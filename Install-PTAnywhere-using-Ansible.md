@@ -17,7 +17,7 @@ Copy _vars.secret.yml.edit_ file to  __vars.secret.yml__ and edit it following t
 You might also want to customize the values of the following __variables__:
  * _proxy\_env_ in _group\_vars/local_. Empty values will be simply ignored.
  * _remote\_group_ in _group\_vars/local_. By default, it has the same name as the remote user.
- * _installation\_file_ in _group\_vars/pt_backend_. This is the compressed folder of the base Packet Tracer installation. For more information, check [this page](https://github.com/PTAnywhere/ptAnywhere-installation/wiki/Preparing-the-PT-installation).
+ * _installation\_file_ in _group\_vars/pt_backend_. This is the compressed folder of the base _Packet Tracer_ installation. For more information, check [this page](https://github.com/PTAnywhere/ptAnywhere-installation/wiki/Preparing-the-PT-installation).
  * _pt\_configuration\_file_ in _group\_vars/pt_backend_. You can set to "false" if you do not want to copy it.  For more information, check [this page](https://github.com/PTAnywhere/ptAnywhere-installation/wiki/Preparing-the-PT-installation).
 
 # Typical usage
@@ -49,8 +49,9 @@ If you are planning to edit the script (or the [inventory file](http://docs.ansi
  * _tomcat7_ installs and configures [Tomcat 7](https://tomcat.apache.org/index.html).
  * _redis_ installs and configures [Redis](http://redis.io/).
  * _docker_ installs and configures [Docker](https://www.docker.com/).
- * _packetTracer\_multiple_ creates a Docker container with a Packet Tracer installation inside and installs the [HTTP API](https://github.com/PTAnywhere/pt-instances-management) to manage it.
- * _packetTracer\_unique_ configures a standalone Packet Tracer installation (with VNC access).
- * _packetTracer\_unique\_backup_ fetches the PT configuration files.
- * _vnc_ installs and configures [VNC](https://en.wikipedia.org/wiki/Virtual_Network_Computing) to access to the machine through it.
+ * _packetTracer\_docker_ creates a _Docker_ image with _PT_, the [Xcfe Desktop](http://www.xfce.org/) and [VNC](http://www.tightvnc.com/) access.
+ * _packetTracer\_docker\_xvfb_ creates a _Docker_ image with _PT_, [Xvfb](https://en.wikipedia.org/wiki/Xvfb) and [VNC](http://www.karlrunge.com/x11vnc/) access. Optionally, it can also install the _Xcfe Desktop_.
+ * _pt\_instance\_manager_ creates a Docker container with a _Packet Tracer_ installation inside and installs the [HTTP API](https://github.com/PTAnywhere/pt-instances-management) to manage it.
+ * _pt\_configurator_ configures a standalone _Packet Tracer_ installation (with VNC access).
+ * _pt\_configurator\_backup_ fetches the PT configuration files.
  * _proxy_ configures the HTTP, HTTPS and FTP proxies in the environment and in Git.
