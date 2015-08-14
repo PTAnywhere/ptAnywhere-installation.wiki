@@ -8,7 +8,7 @@ The machines can belong to three different groups:
  * _scheduling_ is the group which contains the machines where the session information will be stored.
  * _pt\_backend_ groups the machines which provide PT instances through their internal [HTTP API](https://github.com/PTAnywhere/pt-instances-management).
  * ([learninglocker-centos7](https://github.com/gomezgoiri/learninglocker-centos7)'s installation script can be found in its own repository)
- * (_pt\_configuration_ is used for the machine where the base PT installation is prepared. Therefore it can be destroyed afterwards)
+ * (_pt\_configuration_ is used for the machine where the base PT installation is prepared. Therefore, it can be destroyed afterwards)
 
 ![PTAnywhere installation diagram with Ansible groups](https://raw.githubusercontent.com/wiki/PTAnywhere/ptAnywhere-installation/typical_installation_ansible.png)
 
