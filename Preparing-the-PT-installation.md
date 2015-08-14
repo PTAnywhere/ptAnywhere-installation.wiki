@@ -8,7 +8,7 @@ To install PT on a Linux machine, you could [do it manually](https://www.youtube
 
 However, the easiest procedure is to create a VM which contains a PT installation (from now on the __installation VM__) using the following command:
 
-    MACHINES='./vagrant/only_packetTracer.rb' vagrant up
+    MACHINES='./vagrant/configuration.rb' vagrant up
 
 
 __Before__ executing this command make sure that:
@@ -39,7 +39,7 @@ Once you have started PT, configure the following options:
 If you are creating the base installation using the _installation VM_ as suggested, run the following command.
 It will create a folder with the desired files in the _/tmp/backup_ directory.
 
-    MACHINES='./vagrant/only_packetTracer.rb' BACKUP=true vagrant provision
+    MACHINES='./vagrant/configuration.rb' BACKUP=true vagrant provision
 
 
 Otherwise, manually back up the following files:
