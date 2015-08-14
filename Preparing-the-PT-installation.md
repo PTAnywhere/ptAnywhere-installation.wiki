@@ -37,14 +37,14 @@ Once you have started PT, configure the following options:
 # Back up the configuration files
 
 If you are creating the base installation using the _installation VM_ as suggested, run the following command.
-It will create a folder with the desired files in the _/tmp/backup_ directory.
+It will create a folder with the desired file in the _/tmp/backup_ directory.
 
     MACHINES='./vagrant/configuration.rb' BACKUP=true vagrant provision
 
 
-Otherwise, manually back up the following files:
+Otherwise, manually create this file following steps:
 
- 1. Create a backup folder (referred as _BACKUP\_PATH_ in the next steps).
+ 1. Create a backup folder (called _BACKUP\_PATH_ in the next steps).
  1. Copy the PT installation directory: ```cp -r {INSTALLATION_PATH}/* {BACKUP_PATH}/installation```
  1. Copy the user configuration directory: ```cp -r {HOME}/pt {BACKUP_PATH}/config```
   * Note that _pt_ corresponds with the name of the base folder of the PT installation (typically _/opt/pt_).
