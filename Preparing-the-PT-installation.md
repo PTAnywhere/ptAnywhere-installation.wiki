@@ -44,9 +44,13 @@ It will create a folder with the desired files in the _/tmp/backup_ directory.
 
 Otherwise, manually back up the following files:
 
- * PT installation directory: ```cd {INSTALLATION_PATH}; tar -zcvf installation.tar.gz ./*```
- * PT configuration file: ```cd; cp .packettracer packettracer.conf```
+ 1. Create a backup folder (referred as _BACKUP\_PATH_ in the next steps).
+ 1. Copy the PT installation directory: ```cp -r {INSTALLATION_PATH}/* {BACKUP_PATH}/installation```
+ 1. Copy the user configuration directory: ```cp -r {HOME}/pt {BACKUP_PATH}/config```
+  * Note that _pt_ corresponds with the name of the base folder of the PT installation (typically _/opt/pt_).
+ 1. Copy the  installation directory: ```cp -r {HOME}/.packettracer {BACKUP_PATH}/packettracer.conf```
    * Note that this is a hidden file in the home directory of the user who run PT.
+ 1. Compress the backup folder: ```cd {BACKUP_PATH}; tar -zcvf installation.tar.gz ./*```
 
 __Note__: You could also only copy PT's installation and run it for the first time in each newly provisioned VM or container.
 However, this will require your intervention for each machine (you will need to close an emerging dialog which appears the first time you run PT).
@@ -55,7 +59,4 @@ To ensure that PT starts automatically without human intervention (i.e., that no
 
 # Tell Ansible where these files are
 
-For this, you need to customize _group\_vars/pt\_backend_ 
-
- * _installation\_file_ should point to _installation.tar.gz_.
- * _pt\_configuration\_file_ should point to _packettracer.conf_.
+For this, you need to customize _group\_vars/pt\_backend_ and make sure that __installation\_file_ points to _installation.tar.gz_.
