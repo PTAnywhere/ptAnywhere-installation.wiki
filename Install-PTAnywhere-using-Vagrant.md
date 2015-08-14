@@ -36,7 +36,7 @@ You can find additional configuration files for creating different installations
 
  * _vagrant/two\_machines.rb_: this file defines a web server called _websvr_ where the [PTAnywhere](https://github.com/PTAnywhere/ptAnywhere) app should be deployed and a support machine called _node1_ which will have an [HTTP API to manage PT instances](https://github.com/gomezgoiri/pt-instances-management) using Docker.
    To create more support machines edit the configuration file on _NOTE 1_.
- * _vagrant/only\_packetTracer.rb_: this is a special configuration which creates a VM with PacketTracer installed and VNC enabled to graphically access to the machine.
+ * _vagrant/configuration.rb_: this is a special configuration which creates a VM with PacketTracer installed and VNC enabled to graphically access to the machine.
    For more information please check [the Preparing the PT installation section](Preparing-the-PT-installation).
 
 
