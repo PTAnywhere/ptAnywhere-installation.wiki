@@ -59,4 +59,4 @@ To ensure that PT starts automatically without human intervention (i.e., that no
 
 # Tell Ansible where these files are
 
-For this, you need to customize _group\_vars/pt\_backend_ and make sure that __installation\_file_ points to _installation.tar.gz_.
+For this, you need to customize _group\_vars/pt\_backend_ and make sure that __installation\_file__ points to _installation.tar.gz_.
