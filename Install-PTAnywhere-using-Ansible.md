@@ -4,7 +4,7 @@ This page describes how to use the Ansible provisioning script.
 
 Edit the __inventory file__ called _machine_ to specify your machine(s) details.
 The machines can belong to three different groups:
- * _web_ is the group which contains the machines which will serve the _PTAnywhere_ web application.
+ * _web_ is the group which contains the machines which will serve the [PTAnywhere API](https://github.com/PTAnywhere/ptAnywhere-api) (and optionally the [HTML widgets](https://github.com/PTAnywhere/ptAnywhere-widgets) which use it).
  * _scheduling_ is the group which contains the machines where the session information will be stored.
  * _pt\_backend_ groups the machines which provide PT instances through their internal [HTTP API](https://github.com/PTAnywhere/pt-instances-management).
  * ([learninglocker-centos7](https://github.com/gomezgoiri/learninglocker-centos7)'s installation script can be found in its own repository)
