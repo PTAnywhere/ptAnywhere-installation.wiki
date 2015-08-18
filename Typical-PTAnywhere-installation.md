@@ -7,4 +7,4 @@ Additionally, it might also serve the web application with the [HTML widgets](ht
 The _PTAnywhere API_ uses a database to handle students' sessions.
 It also relies on one or more _PT managers_ to handle Packet Tracer instances.
 Each manager can handle several concurrent instances.
-Optionally, the webapp can also record interaction details in a Learning Record Store (LRS).
+Optionally, the API can also record interaction details in a Learning Record Store (LRS).
