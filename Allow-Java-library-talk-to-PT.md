@@ -1,4 +1,4 @@
-The Java library which allows you to talk to _Packet Tracer_ using _IPC_ is called __ptipc_.
+The Java library which allows you to talk to _Packet Tracer_ using _IPC_ is called __ptipc__.
 You need to configure some authentication parameters in _Ptipc_ before using it in any application.
 
 In this page we will describe how to make the library communicate with _Packet Tracer_ using a PT application.
