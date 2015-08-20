@@ -29,6 +29,10 @@ Once you have started PT, configure the following options:
    * Go to Extensions > IPC > Options...
    * Listen Port Number: 39000.
    * Always Listen On Start: checked.
+ * Configure Authentication
+   * Go to Extensions > IPC > Configure Apps...
+   * Select _PT Forge_ and in the _Settings_ label, mark it to start "On Demand".
+   * Wait... what _PT Forge_ application are you talking about? [Click here](Allow-Java-library-talk-to-PT) for more information.
  * Save the options
    * Go to Options > Preferences > Administrative (tab) > Write Options To PT Installed Folder
    * Press the "Write" button.
