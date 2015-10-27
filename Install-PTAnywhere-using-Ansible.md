@@ -1,5 +1,7 @@
 This page describes how to use the Ansible provisioning script.
 
+Have you already parametrized it and do you want to run it? Please check [this page](https://github.com/PTAnywhere/ptAnywhere-installation/wiki/Requirements) first.
+
 # Configuration
 
 Edit the __inventory file__ called _machine_ to specify your machine(s) details.
