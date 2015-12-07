@@ -25,7 +25,7 @@ You might also want to customize the values of the following __variables__:
 
 Go to this project's root directory and simply type:
 
-    ansible-playbook -vvvv -u [remote-user] -l 'local' -i machine --private-key [private-key-location] main.yml
+    ansible-playbook -vvvv -u [remote-user] -i machine --private-key [private-key-location] --ask-become-pass main.yml
 
 You can also use any of the other _entry points_ described in the next section.
 For example, to install only the web server run:
