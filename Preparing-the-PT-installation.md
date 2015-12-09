@@ -27,7 +27,8 @@ If you have created the _installation VM_ as suggested, simply start a VNC sessi
 Once you have started PT, configure the following options:
  * Configure IPC
    * Go to Extensions > IPC > Options...
-   * Listen Port Number: 39000.
+   * ~~Listen Port Number: 39000.~~ (you can now skip this step as the port number is specified later using the _--ipc-port_ parameter)
+   * Allow Remote Applications: checked.
    * Always Listen On Start: checked.
  * Configure Authentication
    * Go to Extensions > IPC > Configure Apps...
