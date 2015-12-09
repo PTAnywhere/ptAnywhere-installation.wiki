@@ -50,6 +50,7 @@ mkdir sampleApp
     <INSTANCES>1</INSTANCES>
 </PT_APP_META>
 ```
+  * Note _LOADING_ option [affects how Packet Tracer can be launched](https://github.com/PTAnywhere/ptAnywhere-installation/issues/6). Use _ON\_STARTUP_ to avoid issues.
 
 4\. Create a PTA called _sampleApp.pta_ in _APP\_FOLDER_.
 ```
