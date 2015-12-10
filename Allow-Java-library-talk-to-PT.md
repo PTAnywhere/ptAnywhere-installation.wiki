@@ -55,6 +55,11 @@ mkdir sampleApp
 4\. Create a PTA called _sampleApp.pta_ in _APP\_FOLDER_. This file is the encrypted version of the previous xml.
 ```
 cd $PT_PATH/extensions
+./meta sampleApp/sampleApp.pta sampleApp/sampleApp.xml
+```
+ * Is it signed? This is required to launch it on startup (not our case). Try adding the following parameter.
+```
+cd $PT_PATH/extensions
 ./meta sampleApp/sampleApp.pta sampleApp/sampleApp.xml -c ../ptserver-ou.p12
 [ENTER] (for a certificate with an empty passphrase)
 ```
