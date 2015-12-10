@@ -50,9 +50,9 @@ mkdir sampleApp
     <INSTANCES>1</INSTANCES>
 </PT_APP_META>
 ```
-  * Note _LOADING_ option [affects how Packet Tracer can be launched](https://github.com/PTAnywhere/ptAnywhere-installation/issues/6). Use _ON\_STARTUP_ to avoid issues.
+  * Note _LOADING_ option  affects how the _ExApp_ is launched in _Packet Tracer_. Use _ON\_STARTUP_ to launch/open it automatically on startup. For this, you might require then to sign it and mark the publisher as trusted on _Preferences > Publishers > Add..._. Use _ON\_DEMAND_ if you don't need to launch your application from _Packet Tracer_ (our case).
 
-4\. Create a PTA called _sampleApp.pta_ in _APP\_FOLDER_.
+4\. Create a PTA called _sampleApp.pta_ in _APP\_FOLDER_. This file is the encrypted version of the previous xml.
 ```
 cd $PT_PATH/extensions
 ./meta sampleApp/sampleApp.pta sampleApp/sampleApp.xml -c ../ptserver-ou.p12
