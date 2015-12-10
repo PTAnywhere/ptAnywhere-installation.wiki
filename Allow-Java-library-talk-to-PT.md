@@ -57,7 +57,7 @@ mkdir sampleApp
 cd $PT_PATH/extensions
 ./meta sampleApp/sampleApp.pta sampleApp/sampleApp.xml
 ```
- * Is it signed? This is required to launch it on startup (not our case). Try adding the following parameter.
+ * Do you need to sign it? Try adding the following parameter. (Note: this is required to launch it on startup, which is not the PTAnywhere case)
 ```
 cd $PT_PATH/extensions
 ./meta sampleApp/sampleApp.pta sampleApp/sampleApp.xml -c ../ptserver-ou.p12
