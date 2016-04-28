@@ -15,7 +15,15 @@ __Before__ executing this command make sure that:
 
  * _vars.secret.yml_ exists and has a VNC password set by you.
  * _installation\_file_ inside the _group\_vars/pt\_backend_ file points to a _tar.gz_ file with the base PacketTracer installation. For example, the one you have downloaded from the official site.
+  * _Warning_: Make sure that there is a folder called _installation_ containing the PT files in the root of the compressed file (tar.gz).
  * The folder _/tmp/backup_ exists. You could also change the folder to be synced in _vagrant/only\_packetTracer.rb_.
+
+
+# Install PT
+
+If you are not reusing a previous Packet Tracer installation folder (i.e., you are installing it for the first time), execute the following command and follow the instructions.
+
+    /opt/pt $ bin/PacketTracer6
 
 
 # Configure PT
