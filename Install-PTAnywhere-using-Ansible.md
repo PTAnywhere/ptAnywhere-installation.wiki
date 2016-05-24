@@ -17,7 +17,7 @@ The machines can belong to three different groups:
 Copy _vars.secret.yml.edit_ file to  __vars.secret.yml__ and edit it following the instructions detailed in the file.
 
 You might also want to customize the values of the following __variables__:
- * _Proxies_ can be set in a new role and assign machines to that group in the inventory file. To see a working example, check _group\_vars/kmi\_proxied_ and _group\_vars/kmi\_dmz_ and the _kmi-staging_ inventory file.
+ * _Proxies_ can be set in a new role and assign machines to that role in the inventory file. To see a working example, check _group\_vars/kmi\_proxied_ and _group\_vars/kmi\_dmz_ and the _kmi-staging_ inventory file.
  * _remote\_group_ in _group\_vars/local_. By default, it has the same name as the remote user. It can be overridden by setting a _custom\_remote\_group_ variable in the inventory file. To see an example, check the _kmi-staging_ file.
  * _installation\_file_ in _group\_vars/pt\_installation_. This is the compressed folder of the base _Packet Tracer_ installation. For more information, check [this page](https://github.com/PTAnywhere/ptAnywhere-installation/wiki/Preparing-the-PT-installation).
 
