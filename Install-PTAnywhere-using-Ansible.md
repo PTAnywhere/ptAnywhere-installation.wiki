@@ -17,15 +17,15 @@ The machines can belong to three different groups:
 Copy _vars.secret.yml.edit_ file to  __vars.secret.yml__ and edit it following the instructions detailed in the file.
 
 You might also want to customize the values of the following __variables__:
- * _proxy\_env_ in _group\_vars/local_. Empty values will be simply ignored.
- * _remote\_group_ in _group\_vars/local_. By default, it has the same name as the remote user.
- * _installation\_file_ in _group\_vars/pt_backend_. This is the compressed folder of the base _Packet Tracer_ installation. For more information, check [this page](https://github.com/PTAnywhere/ptAnywhere-installation/wiki/Preparing-the-PT-installation).
+ * _Proxies_ can be set in a new role and assign machines to that group in the inventory file. To see a working example, check _group\_vars/kmi\_proxied_ and _group\_vars/kmi\_dmz_ and the _kmi-staging_ inventory file.
+ * _remote\_group_ in _group\_vars/local_. By default, it has the same name as the remote user. It can be overridden by setting a _custom\_remote\_group_ variable in the inventory file. To see an example, check the _kmi-staging_ file.
+ * _installation\_file_ in _group\_vars/pt\_installation_. This is the compressed folder of the base _Packet Tracer_ installation. For more information, check [this page](https://github.com/PTAnywhere/ptAnywhere-installation/wiki/Preparing-the-PT-installation).
 
 # Typical usage
 
 Go to this project's root directory and simply type:
 
-    ansible-playbook -vvvv -u [remote-user] -i machine --private-key [private-key-location] --ask-become-pass main.yml
+    ansible-playbook -vvvv -u [remote-user] -i machine --ask-become-pass main.yml
 
 You can also use any of the other _entry points_ described in the next section.
 For example, to install only the web server run:
